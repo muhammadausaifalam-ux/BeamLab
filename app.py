@@ -613,7 +613,7 @@ with st.sidebar:
 # LOAD INPUTS
 # =====================================================
 
-st.header("📐 Loading configuration")
+st.header("📐 Load configuration")
 
 st.info(
     "Enter downward forces and distributed loads as positive. "
